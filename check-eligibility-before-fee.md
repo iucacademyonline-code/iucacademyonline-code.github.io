@@ -22,6 +22,6 @@ title: Check eligibility before you pay the form fee
 
 IUC Academy is a private, free learning website. Its eligibility guide covers age limit, qualification, category relaxation, physical standards and documents for SSC, UPSC, Railway, Bank and Police jobs. Always confirm the final rule in the official notification.
 
-Eligibility guide: https://www.iucacademy.com/government-exam-eligibility
+Eligibility guide: [IUC Academy eligibility guide](https://www.iucacademy.com/government-exam-eligibility)
 
 [Back to all guides](./)
