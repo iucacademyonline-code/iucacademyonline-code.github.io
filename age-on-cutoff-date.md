@@ -22,6 +22,6 @@ title: Calculating your age on the cut-off date
 
 IUC Academy is a private, free learning website. Its age calculator gives your exact age in years, months and days on any cut-off date, which is useful for UPSC, SSC and banking exams, school admissions and official forms. Always confirm the final rule in the official notification.
 
-Age calculator: https://www.iucacademy.com/utility-studio/tools/age-calc.html
+Age calculator: [IUC Academy age calculator](https://www.iucacademy.com/utility-studio/tools/age-calc.html)
 
 [Back to all guides](./)
