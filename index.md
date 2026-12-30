@@ -14,3 +14,8 @@ Short, practical guides for people preparing for competitive exams. IUC Academy 
 - [Practise with a time limit for every section](practise-with-section-timers.html)
 
 - [Turn a long study PDF into a print-ready booklet](print-study-pdf-as-booklet.html)
+
+## Free mini-courses
+
+- [A syllabus board that you actually update: planner mini-course](free-course-kanban-study-board.html)
+- [Turn a photo of a printed page into editable text: an OCR mini-course](free-course-photo-to-text-ocr.html)
